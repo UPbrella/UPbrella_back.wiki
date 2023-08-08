@@ -13,7 +13,7 @@
 
 # ⏺ 기술 회고
 
-* [회고]()
+* [Upbrella 기술 블로그](https://upbrella.github.io/)
 
 # 👨‍👦‍👦Use Case Diagram
 - [Use Case Diagram]()
