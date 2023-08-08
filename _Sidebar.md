@@ -9,6 +9,7 @@
 * [7월 11일 회의](https://github.com/UPbrella/UPbrella_back/wiki/7%EC%9B%94-11%EC%9D%BC-%ED%9A%8C%EC%9D%98%EB%A1%9D)
 * [7월 14일 회의](https://github.com/UPbrella/UPbrella_back/wiki/7%EC%9B%94-14%EC%9D%BC-%ED%9A%8C%EC%9D%98%EB%A1%9D)
 * [7월 21일 회의](https://github.com/UPbrella/UPbrella_back/wiki/7%EC%9B%94-21%EC%9D%BC-%ED%9A%8C%EC%9D%98%EB%A1%9D)
+* [7월 26일 회의](https://github.com/UPbrella/UPbrella_back/wiki/7%EC%9B%94-26%EC%9D%BC-%ED%9A%8C%EC%9D%98%EB%A1%9D)
 
 # ⏺ 기술 회고
 
