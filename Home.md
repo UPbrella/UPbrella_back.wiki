@@ -19,6 +19,7 @@
 지속가능한️ 공동체와 환경적 임팩트를 창출합니다.
 비가 오는 날, 누구나 쉽게 할 수 있는 작은 행동이 모여
 더 나은 세상을 만들 수 있다고 여깁니다. 업브렐라 프로젝트는 2021년 출범 후 WIX 기반으로 운영되고 있던 플랫폼을 운영 불편함 개선, 사용자 편의 기능 추가를 위해 마이그레이션하는 프로젝트입니다.
+
 <br></br>
 ## 👨‍👩‍👧‍👧 Backend Team 소개
 
@@ -56,3 +57,16 @@
 ![Fixture Monkey](https://img.shields.io/badge/FixtureMonkey-138888?style=flat&logoColor=white)
 ![IntelliJ IDEA](https://img.shields.io/badge/-IntelliJ%20IDEA-FF3850?style=flat&logo=IntelliJ%20IDEA&logoColor=white)
 
+## 🌂 기타
+
+### [Rest API Docs](https://github.com/UPbrella/UPbrella_back/wiki/REST-API-Docs)
+
+Rest Docs를 기반으로한 API 문서입니다.
+### [ERD](https://github.com/UPbrella/UPbrella_back/wiki/ERD)
+데이터 베이스 설계 및 DDL입니다.
+
+### [회의록](https://github.com/UPbrella/UPbrella_back/wiki/7%EC%9B%94-10%EC%9D%BC-%ED%9A%8C%EC%9D%98%EB%A1%9D)
+백엔드 내부 회의록을 별도로 기록합니다. 전체 회의는 Notion space에서 진행됩니다.
+
+### [업브렐라 기술 블로그](https://upbrella.github.io/)
+기획, 디자이너, 엔지니어가 공유하는 기술적인 도전과 운영에서 생긴 이슈들을 기록하기 위한 공간입니다.
