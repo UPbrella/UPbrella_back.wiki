@@ -1,6 +1,6 @@
 # 📋 협업 컨벤션
 
-- [협업 컨벤션]()
+- [협업 컨벤션](https://github.com/UPbrella/UPbrella_back/wiki/%ED%98%91%EC%97%85-%EC%BB%A8%EB%B2%A4%EC%85%98)
 
 # 🎙️ 회의록
 
