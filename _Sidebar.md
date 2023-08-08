@@ -23,7 +23,7 @@
 
 
 # 🐬 database
-- [ERD Diagram]()
+- [ERD Diagram](https://github.com/UPbrella/UPbrella_back/wiki/ERD)
 - [DDL](https://github.com/UPbrella/UPbrella_back/wiki/DDL)
 
 # ⛏ Infra
