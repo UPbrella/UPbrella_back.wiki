@@ -18,7 +18,7 @@
 # 👨‍👦‍👦Use Case Diagram
 - [Use Case Diagram]()
 
-# 🦄 API REST DOCS
+# 🦄 API REST Docs
 - [API DOCS](https://github.com/UPbrella/UPbrella_back/wiki/REST-API-Docs)
 
 
