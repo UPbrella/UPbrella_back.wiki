@@ -24,7 +24,7 @@
 
 # 🐬 database
 - [ERD Diagram]()
-- [DDL]()
+- [DDL](https://github.com/UPbrella/UPbrella_back/wiki/DDL)
 
 # ⛏ Infra
 - [프로젝트 인프라 개요]()
