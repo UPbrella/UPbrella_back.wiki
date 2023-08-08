@@ -4,8 +4,8 @@
 
 # 🎙️ 회의록
 
-* [230511(목)]()
-* [230512(금)]()
+* [7월 7일 회의](https://github.com/UPbrella/UPbrella_back/wiki/7%EC%9B%94-7%EC%9D%BC-%ED%9A%8C%EC%9D%98%EB%A1%9D)
+* [230512]()
 
 # ⏺ 기술 회고
 
