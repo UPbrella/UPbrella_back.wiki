@@ -5,7 +5,7 @@
 # 🎙️ 회의록
 
 * [7월 7일 회의](https://github.com/UPbrella/UPbrella_back/wiki/7%EC%9B%94-7%EC%9D%BC-%ED%9A%8C%EC%9D%98%EB%A1%9D)
-* [230512]()
+* [7월 10일 회의](https://github.com/UPbrella/UPbrella_back/wiki/7%EC%9B%94-10%EC%9D%BC-%ED%9A%8C%EC%9D%98%EB%A1%9D)
 
 # ⏺ 기술 회고
 
