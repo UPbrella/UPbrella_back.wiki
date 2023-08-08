@@ -18,7 +18,7 @@
 # 👨‍👦‍👦Use Case Diagram
 - [Use Case Diagram]()
 
-# 🦄 API DOCS/API 스펙
+# 🦄 API REST DOCS
 - [API DOCS]()
 
 
