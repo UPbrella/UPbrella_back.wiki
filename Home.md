@@ -19,6 +19,10 @@
 지속가능한️ 공동체와 환경적 임팩트를 창출합니다.
 비가 오는 날, 누구나 쉽게 할 수 있는 작은 행동이 모여
 더 나은 세상을 만들 수 있다고 여깁니다. 업브렐라 프로젝트는 2021년 출범 후 WIX 기반으로 운영되고 있던 플랫폼을 운영 불편함 개선, 사용자 편의 기능 추가를 위해 마이그레이션하는 프로젝트입니다.
+<br></br>
+<div align="center">
+  <img width=450 src="https://github.com/Gwonwoo-Nam/Upbrella_back/assets/112251635/ba98b6a1-ad92-4e62-8d53-3b6d14646a2a" alt="Centered Image">
+</div>
 
 <br></br>
 ## 👨‍👩‍👧‍👧 Backend Team 소개
@@ -35,7 +39,7 @@
 |[luke](https://github.com/acceptor-gyu)  |  [poro](https://github.com/Gwonwoo-Nam)|                          [birdie](https://github.com/birdieHyun)                          |
 <br>
 
-
+<br></br>
 ## 🧾 기술 스택
 
 ### 공통
@@ -45,18 +49,30 @@
 
 ### Infrastructure & CI/CD
 
-<img src="https://img.shields.io/badge/AWS%20EC2-FA7343?style=flat&logo=amazonec2&logoColor=white"/> <img src="https://img.shields.io/badge/AWS%20S3-569A31?style=flat&logo=amazons3&logoColor=white"/> 
+
 ![nginx](https://img.shields.io/badge/nginx-009639?style=flat&logo=nginx&logoColor=white)
+<img src="https://img.shields.io/badge/Amazon%20EC2-FA7343?style=flat&logo=amazonec2&logoColor=white"/>
+![AWS ECR](https://img.shields.io/badge/Amazon%20ECR-FF9900?style=flat)
+![AWS ECS](https://img.shields.io/badge/Amazon%20ECS-FF9900?style=flat&logo=amazonecs&logoColor=white)
+![AWS S3](https://img.shields.io/badge/Amazon%20S3-569A31?style=flat&logo=amazons3&logoColor=white)
+![AWS RDS](https://img.shields.io/badge/Amazon%20RDS-527FFF?style=flat&logo=amazonrds&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat&logo=redis&logoColor=white)
 ![Github Actions](https://img.shields.io/badge/Github%20Actions-2088FF?style=flat&logo=GithubActions&logoColor=white)
-![AWS Codedeploy](https://img.shields.io/badge/AWS%20Codedeploy-yellowgreen?style=flat)
 
 ### Back-End
 
 <img src="https://img.shields.io/badge/Java-007396?style=flat&logo=java&logoColor=white"/> <img src="https://img.shields.io/badge/Gradle-02303A?style=flat&logo=Gradle&logoColor=white"/> <img src="https://img.shields.io/badge/SpringBoot-6DB33F?style=flat&logo=SpringBoot&logoColor=white"/> <img src="https://img.shields.io/badge/Spring%20Data%20JPA-03EF62?style=flat"/> <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=MySQL&logoColor=white"/> ![QueryDSL](https://img.shields.io/badge/QueryDSL-blueviolet?style=flat)
 ![OAuth 2.0](https://img.shields.io/badge/OAuth-EB5424?style=flat) ![Jacoco](https://img.shields.io/badge/Jacoco-23E396?style=flat&logoColor=white) ![RestDocs](https://img.shields.io/badge/RestDocs-63E296?style=flat&logoColor=white)
-![Fixture Monkey](https://img.shields.io/badge/FixtureMonkey-138888?style=flat&logoColor=white)
 ![IntelliJ IDEA](https://img.shields.io/badge/-IntelliJ%20IDEA-FF3850?style=flat&logo=IntelliJ%20IDEA&logoColor=white)
+<br></br>
+## ☁ 인프라 구성도
 
+![image](https://github.com/UPbrella/UPbrella_back/assets/112251635/5f743bdf-3377-44e8-95ad-3946030c5a39)
+<br></br>
+## 🌊 CI/CD 흐름도
+
+![image](https://github.com/UPbrella/UPbrella_back/assets/112251635/b2f923f0-0c7d-4d73-9f58-e853f605576c)
+<br></br>
 ## 🌂 기타
 
 ### [Rest API Docs](https://github.com/UPbrella/UPbrella_back/wiki/REST-API-Docs)
