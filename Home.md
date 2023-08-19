@@ -67,7 +67,7 @@
 ![IntelliJ IDEA](https://img.shields.io/badge/-IntelliJ%20IDEA-FF3850?style=flat&logo=IntelliJ%20IDEA&logoColor=white)
 <br></br>
 ## ☁ 인프라 구성도
-![image](https://github.com/Gwonwoo-Nam/Upbrella_back/assets/112251635/b2305124-b90f-402d-a37f-ff69f5303eae)
+![image](https://github.com/UPbrella/UPbrella_back/assets/112251635/eedd64f2-395f-4354-81ec-a734f52c8344)
 
 
 
