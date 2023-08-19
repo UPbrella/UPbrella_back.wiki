@@ -49,13 +49,14 @@
 
 ### Infrastructure & CI/CD
 
-
-![nginx](https://img.shields.io/badge/nginx-009639?style=flat&logo=nginx&logoColor=white)
-<img src="https://img.shields.io/badge/Amazon%20EC2-FA7343?style=flat&logo=amazonec2&logoColor=white"/>
+![AWS EC2](https://img.shields.io/badge/Amazon%20EC2-FA7343?style=flat&logo=amazonec2&logoColor=white)
 ![AWS ECR](https://img.shields.io/badge/Amazon%20ECR-FF9900?style=flat)
 ![AWS ECS](https://img.shields.io/badge/Amazon%20ECS-FF9900?style=flat&logo=amazonecs&logoColor=white)
 ![AWS S3](https://img.shields.io/badge/Amazon%20S3-569A31?style=flat&logo=amazons3&logoColor=white)
 ![AWS RDS](https://img.shields.io/badge/Amazon%20RDS-527FFF?style=flat&logo=amazonrds&logoColor=white)
+<br></br>
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
+![nginx](https://img.shields.io/badge/nginx-009639?style=flat&logo=nginx&logoColor=white)
 ![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat&logo=redis&logoColor=white)
 ![Github Actions](https://img.shields.io/badge/Github%20Actions-2088FF?style=flat&logo=GithubActions&logoColor=white)
 
@@ -66,12 +67,14 @@
 ![IntelliJ IDEA](https://img.shields.io/badge/-IntelliJ%20IDEA-FF3850?style=flat&logo=IntelliJ%20IDEA&logoColor=white)
 <br></br>
 ## ☁ 인프라 구성도
+![image](https://github.com/Gwonwoo-Nam/Upbrella_back/assets/112251635/b2305124-b90f-402d-a37f-ff69f5303eae)
 
-![image](https://github.com/UPbrella/UPbrella_back/assets/112251635/5f743bdf-3377-44e8-95ad-3946030c5a39)
+
+
 <br></br>
 ## 🌊 CI/CD 흐름도
+![image](https://github.com/Gwonwoo-Nam/Upbrella_back/assets/112251635/e6d3ee85-06d1-495d-8287-c8d0a7e477fe)
 
-![image](https://github.com/UPbrella/UPbrella_back/assets/112251635/b2f923f0-0c7d-4d73-9f58-e853f605576c)
 <br></br>
 ## 🌂 기타
 
