@@ -20,7 +20,7 @@
 - [Use Case Diagram]()
 
 # 🦄 API REST Docs
-- [API DOCS](https://github.com/UPbrella/UPbrella_back/wiki/REST-API-Docs)
+- [API DOCS](http://upbrella-dev.site:8080/docs/index.html)
 
 
 # 🐬 database
