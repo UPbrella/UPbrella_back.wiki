@@ -25,57 +25,7 @@
 </div>
 
 <br></br>
-## 👨‍👩‍👧‍👧 Backend Team 소개
 
-
-<p align="center"><img src="https://user-images.githubusercontent.com/115435784/252514581-a097e8f7-08a7-42e8-a790-365e428ce382.png" width=550px/>
-
-<br>
-
-
-|                  김성규                   |                   남권우                   |                                            임동현                                            |
-|:--------------------------------------:|:---------------------------------------:|:-----------------------------------------------------------------------------------------:|
-|                ![사진](https://avatars.githubusercontent.com/u/71162390?v=4)                 |                 ![사진](https://avatars.githubusercontent.com/u/112251635?v=4)                 |               ![사진](https://avatars.githubusercontent.com/u/115435784?v=4)                |
-|[luke](https://github.com/acceptor-gyu)  |  [poro](https://github.com/Gwonwoo-Nam)|                          [birdie](https://github.com/birdieHyun)                          |
-<br>
-
-<br></br>
-## 🧾 기술 스택
-
-### 공통
-
-![Git](https://img.shields.io/badge/-Git-F05032?style=flat&logo=Git&logoColor=white)
-![GitHub](https://img.shields.io/badge/-GitHub-181717?style=flat&logo=GitHub&logoColor=white)
-
-### Infrastructure & CI/CD
-
-![AWS EC2](https://img.shields.io/badge/Amazon%20EC2-FA7343?style=flat&logo=amazonec2&logoColor=white)
-![AWS ECR](https://img.shields.io/badge/Amazon%20ECR-FF9900?style=flat)
-![AWS ECS](https://img.shields.io/badge/Amazon%20ECS-FF9900?style=flat&logo=amazonecs&logoColor=white)
-![AWS S3](https://img.shields.io/badge/Amazon%20S3-569A31?style=flat&logo=amazons3&logoColor=white)
-![AWS RDS](https://img.shields.io/badge/Amazon%20RDS-527FFF?style=flat&logo=amazonrds&logoColor=white)
-<br></br>
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
-![nginx](https://img.shields.io/badge/nginx-009639?style=flat&logo=nginx&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat&logo=redis&logoColor=white)
-![Github Actions](https://img.shields.io/badge/Github%20Actions-2088FF?style=flat&logo=GithubActions&logoColor=white)
-
-### Back-End
-
-<img src="https://img.shields.io/badge/Java-007396?style=flat&logo=java&logoColor=white"/> <img src="https://img.shields.io/badge/Gradle-02303A?style=flat&logo=Gradle&logoColor=white"/> <img src="https://img.shields.io/badge/SpringBoot-6DB33F?style=flat&logo=SpringBoot&logoColor=white"/> <img src="https://img.shields.io/badge/Spring%20Data%20JPA-03EF62?style=flat"/> <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=MySQL&logoColor=white"/> ![QueryDSL](https://img.shields.io/badge/QueryDSL-blueviolet?style=flat)
-![OAuth 2.0](https://img.shields.io/badge/OAuth-EB5424?style=flat) ![Jacoco](https://img.shields.io/badge/Jacoco-23E396?style=flat&logoColor=white) ![RestDocs](https://img.shields.io/badge/RestDocs-63E296?style=flat&logoColor=white)
-![IntelliJ IDEA](https://img.shields.io/badge/-IntelliJ%20IDEA-FF3850?style=flat&logo=IntelliJ%20IDEA&logoColor=white)
-<br></br>
-## ☁ 인프라 구성도
-![image](https://github.com/UPbrella/UPbrella_back/assets/112251635/eedd64f2-395f-4354-81ec-a734f52c8344)
-
-
-
-<br></br>
-## 🌊 CI/CD 흐름도
-![image](https://github.com/Gwonwoo-Nam/Upbrella_back/assets/112251635/e6d3ee85-06d1-495d-8287-c8d0a7e477fe)
-
-<br></br>
 ## 🌂 기타
 
 ### [Rest API Docs](https://github.com/UPbrella/UPbrella_back/wiki/REST-API-Docs)
